@@ -1,0 +1,14 @@
+C:\programming hero\my-space\learn-c-sharp\first-program\bin\Debug\net10.0\first-program.exe
+C:\programming hero\my-space\learn-c-sharp\first-program\bin\Debug\net10.0\first-program.deps.json
+C:\programming hero\my-space\learn-c-sharp\first-program\bin\Debug\net10.0\first-program.runtimeconfig.json
+C:\programming hero\my-space\learn-c-sharp\first-program\bin\Debug\net10.0\first-program.dll
+C:\programming hero\my-space\learn-c-sharp\first-program\bin\Debug\net10.0\first-program.pdb
+C:\programming hero\my-space\learn-c-sharp\first-program\obj\Debug\net10.0\first-program.GeneratedMSBuildEditorConfig.editorconfig
+C:\programming hero\my-space\learn-c-sharp\first-program\obj\Debug\net10.0\first-program.AssemblyInfoInputs.cache
+C:\programming hero\my-space\learn-c-sharp\first-program\obj\Debug\net10.0\first-program.AssemblyInfo.cs
+C:\programming hero\my-space\learn-c-sharp\first-program\obj\Debug\net10.0\first-program.csproj.CoreCompileInputs.cache
+C:\programming hero\my-space\learn-c-sharp\first-program\obj\Debug\net10.0\first-program.dll
+C:\programming hero\my-space\learn-c-sharp\first-program\obj\Debug\net10.0\refint\first-program.dll
+C:\programming hero\my-space\learn-c-sharp\first-program\obj\Debug\net10.0\first-program.pdb
+C:\programming hero\my-space\learn-c-sharp\first-program\obj\Debug\net10.0\first-program.genruntimeconfig.cache
+C:\programming hero\my-space\learn-c-sharp\first-program\obj\Debug\net10.0\ref\first-program.dll
