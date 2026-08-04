@@ -12,3 +12,4 @@ C:\programming hero\my-space\learn-c-sharp\first-program\obj\Debug\net10.0\refin
 C:\programming hero\my-space\learn-c-sharp\first-program\obj\Debug\net10.0\first-program.pdb
 C:\programming hero\my-space\learn-c-sharp\first-program\obj\Debug\net10.0\first-program.genruntimeconfig.cache
 C:\programming hero\my-space\learn-c-sharp\first-program\obj\Debug\net10.0\ref\first-program.dll
+C:\programming hero\my-space\learn-c-sharp\first-program\obj\Debug\net10.0\first-program.sourcelink.json
