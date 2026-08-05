@@ -213,6 +213,7 @@ class mathematicalOperator
          Console.WriteLine("division with decimal " + divisionWithDecimal.ToString("F3"));
          result = number1 % number2;
          Console.WriteLine("reminder " + result);
+         Console.WriteLine("reminder " + result);
         
     
      
